@@ -384,3 +384,143 @@ Master's in Cybersecurity | Wright State University
 
 [LinkedIn](https://www.linkedin.com/in/tanveer-akash-matha-4ab335204/) |
 [GitHub](https://github.com/tannveerakash)
+
+
+
+
+
+#### pfSense Setup Wizard
+
+![pfSense Setup Wizard](01-installation/pfsense-setup-wizard.png)
+
+#### pfSense Dashboard
+
+![pfSense Dashboard](01-installation/pfsense-dashboard-overview.png)
+
+
+
+
+
+#### Ubuntu IP Configuration and Connectivity
+
+![Ubuntu Network Configuration](02-network-configuration/ubuntu-ip-routing-and-ping.png)
+
+
+
+
+
+#### Initial Blocked ICMP Traffic
+
+![Blocked ICMP Traffic](03-firewall-rules/kali-icmp-blocked.png)
+
+#### Default-Deny Firewall Logs
+
+![Default Deny Logs](04-firewall-logs/pfsense-default-deny-logs.png)
+
+
+
+
+
+
+#### Custom WAN Firewall Rule
+
+![ICMP Allow Rule](03-firewall-rules/pfsense-icmp-allow-rule.png)
+
+#### Firewall Rule Configuration
+
+![WAN Rule Configuration 1](03-firewall-rules/pfsense-wan-rule-configuration-01.png)
+
+![WAN Rule Configuration 2](03-firewall-rules/pfsense-wan-rule-configuration-02.png)
+
+#### Successful Connectivity After Applying the Rule
+
+![Allowed ICMP Traffic](03-firewall-rules/kali-icmp-allowed.png)
+
+#### Permitted Traffic Logs
+
+![Allowed ICMP Logs](04-firewall-logs/pfsense-icmp-allowed-logs.png)
+
+
+
+
+
+
+#### Blocked Kali-to-Ubuntu Traffic
+
+![Blocked WAN to LAN Ping](06-packet-capture/kali-wan-to-lan-ping-test.png)
+
+#### Firewall Evidence of Blocked Traffic
+
+![Blocked Traffic Logs](04-firewall-logs/pfsense-kali-to-ubuntu-blocked-logs.png)
+
+
+
+
+
+
+#### Firewall Log Overview
+
+![Firewall Logs](04-firewall-logs/pfsense-firewall-log-overview.png)
+
+
+
+
+
+
+#### ICMP Packet Capture
+
+![Wireshark ICMP Capture](05-wireshark-analysis/wireshark-icmp-capture.png)
+
+#### ICMP Echo Reply Analysis
+
+![ICMP Reply Analysis](05-wireshark-analysis/wireshark-icmp-reply-analysis.png)
+
+
+
+
+
+
+#### Blocked Traffic Captured on WAN
+
+![WAN Packet Capture](06-packet-capture/pfsense-wan-blocked-capture.png)
+
+
+
+
+
+
+#### Initial LAN Capture
+
+![Initial LAN Capture](06-packet-capture/pfsense-lan-blocked-capture.png)
+
+The initial empty capture required additional validation through a positive control experiment.
+
+#### Successful Positive Control
+
+![LAN Positive Control](06-packet-capture/pfsense-lan-positive-control.png)
+
+
+
+
+
+
+#### Final LAN Packet Capture
+
+![Final Blocked LAN Capture](06-packet-capture/pfsense-lan-final-blocked-capture.png)
+
+#### Final Connectivity Verification
+
+![Final Blocked Ping](06-packet-capture/kali-final-blocked-ping.png)
+
+
+
+
+
+
+#### Final WAN Firewall Rules
+
+![Final WAN Rules](03-firewall-rules/pfsense-wan-firewall-rules.png)
+
+#### Final LAN Firewall Rules
+
+![Final LAN Rules](03-firewall-rules/pfsense-lan-firewall-rules.png)
